@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "FeaturesFormApp/1.0.0": {
+        "runtime": {
+          "FeaturesFormApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FeaturesFormApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
